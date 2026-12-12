@@ -1,0 +1,50 @@
+{
+  "provenance": "STATION_TRANSCRIPT_EXTRACT_WITH_ORIGINAL_CHILD_STDOUT_AND_STDERR",
+  "compiled_binaries_changed": false,
+  "usb_smoke": {
+    "completed_at": "2026-12-11T19:58:56.678000-05:00",
+    "executable": "mirror-graphics-smoke.exe",
+    "pre_launch_sha256_checked_by_command": "5ed59606d80ec85a65a7192e993a8419a1b3b8867c3fa5180523dc86b25df8aa",
+    "arguments": [
+      "--usb-generated-smoke"
+    ],
+    "child_exit": 0,
+    "wrapper_exit": 1,
+    "wrapper_error": "FINAL_COMPOSED_RECEIPT_UNEXPECTED",
+    "wrapper_error_cause": "Wrapper queried status; the child writes mode.",
+    "readback_at": "2026-12-11T19:59:19.826000-05:00",
+    "readback": "Original stdout and stage markers validated, HID session closed, two keyboard interfaces OK.",
+    "effect_repeated_for_reconciliation": false,
+    "child_output_sha256": {
+      "COMPOSED_USB_STDOUT.json": "708665a82b4abc124ab58d4fc59f6d8ae6be57089d6401fc8559a38053149abc",
+      "COMPOSED_USB_STAGES.txt": "3a45aed3e6d6868605eac8e029feae15fc6b98ec9135b04801fc0233d0233c0e"
+    }
+  },
+  "leftover_helper_close": {
+    "executable": "hyperx-background-control.exe",
+    "sha256": "401f70e3b432a78d34a4ae1298ffa1b5f48127169b4b37a1d813461349f165c2",
+    "sha256_at_release_copy": "2026-12-11T19:56:14.878000-05:00",
+    "close_at": "2026-12-11T19:58:56.678000-05:00",
+    "binding": "Earlier release-copy hash and identical executable path in the recorded live command, with agreeing current readback.",
+    "effect": "Scope-checked helper exited before graphics process start."
+  },
+  "active_main_guard": {
+    "tested_at": "2026-12-11T20:13:29.3357899-05:00",
+    "pre_test_sha256_checked_by_command": "401f70e3b432a78d34a4ae1298ffa1b5f48127169b4b37a1d813461349f165c2",
+    "status_exit": 0,
+    "close_helper_exit": 3,
+    "main_app_active_after": true
+  },
+  "usb_volatile_smoke": {
+    "completed_at": "2026-12-11T19:44:34.328000-05:00",
+    "executable": "hyperx-usb-output.exe",
+    "pre_launch_sha256_checked_by_command": "c83f147b47507c8f6a7448834b8664aa9112ce846d5e11ff3f31c44e51c216c7",
+    "arguments": [
+      "--smoke-volatile-only"
+    ],
+    "wrapper_exit": 0,
+    "child_output_sha256": {
+      "USB_VOLATILE_STDOUT.json": "a2a7583ccafe6f76ef629a46da8dfa6abec198d1a99d762f72dda123d2702d42"
+    }
+  }
+}
