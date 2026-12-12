@@ -1,0 +1,96 @@
+{
+  "project": "screen-to-keyboard-rgb",
+  "intended_version": "0.1.0",
+  "measured_on": "2026-12-11",
+  "windows_build": "26300.10251",
+  "device": {
+    "vendor_id": "03f0",
+    "product_id": "0591",
+    "revision": "2122",
+    "app": "NGENUITY Legacy 5.39.0.0",
+    "active_display": "MSI G241"
+  },
+  "faulty_mirror": {
+    "cpu_percent": 5.14,
+    "duration_seconds": 8.035,
+    "managed_exception_delta": 1321271,
+    "managed_allocated_delta_bytes": 1514511184,
+    "exception_groups": [
+      {
+        "type": "System.NullReferenceException",
+        "hresult": "0x80004003",
+        "count": 4096
+      }
+    ],
+    "sampler_events_lost": 0
+  },
+  "correction": {
+    "mode": "Base Settings",
+    "preview_color_transitions": [
+      "RED",
+      "BLUE"
+    ],
+    "first_cpu_percent": 1.6,
+    "first_new_exceptions": 0,
+    "restart_cpu_percent": 1.64,
+    "restart_new_exceptions": 0,
+    "restart_sample_seconds": 20.048,
+    "named_presets_preserved": 2
+  },
+  "display_power": {
+    "status": "OBSERVED_ONE_NATURAL_CYCLE",
+    "event": "GUID_SESSION_DISPLAY_STATUS",
+    "ac_unlocked_timeout_seconds": 120,
+    "ac_locked_timeout_seconds": 60,
+    "locked_cycle_tested": false,
+    "off_at": "2026-12-11T20:06:29.4836184-05:00",
+    "on_at": "2026-12-11T20:06:49.7089011-05:00",
+    "stable_sample_counts": [7, 6, 5],
+    "helper_cpu_median_percent": [1.5, 1.58, 1.91],
+    "helper_new_exceptions": [0, 0, 0],
+    "package_watts_median": [151.5, 146.8, 169.3],
+    "off_logitech_agent_cpu_percent_range": [5.0, 5.03],
+    "off_dwm_cpu_percent_range": [4.9, 5.03],
+    "cpu_package_temperature": "NOT_MEASURED",
+    "fan_speed": "NOT_MEASURED",
+    "logitech_dwm_causal_relationship": "UNKNOWN"
+  },
+  "experimental_rust": {
+    "mode": "GENERATED_USB_SUBMITTED",
+    "capture": "Windows.Graphics.Capture",
+    "target": "OWN_GENERATED_WINDOW",
+    "gpu_backend": "D3D11_HARDWARE_COMPUTE",
+    "source_width": 256,
+    "source_height": 128,
+    "readback_bytes": 32,
+    "cells_verified": 8,
+    "hid_frames_submitted": 24,
+    "hid_feature_reports_submitted": 240,
+    "persistent_commands": 0,
+    "visual_verification": "REQUIRED"
+  },
+  "regression": {
+    "audio_endpoint_tests": 4,
+    "home_assistant_http": 200,
+    "windows_restarted_during_test": false,
+    "physical_led_color_observed": false
+  },
+  "binary_assets": [
+    {
+      "name": "hyperx-background-control.exe",
+      "sha256": "401f70e3b432a78d34a4ae1298ffa1b5f48127169b4b37a1d813461349f165c2"
+    },
+    {
+      "name": "hyperx-usb-output.exe",
+      "sha256": "c83f147b47507c8f6a7448834b8664aa9112ce846d5e11ff3f31c44e51c216c7"
+    },
+    {
+      "name": "mirror-core.exe",
+      "sha256": "b6bb5a1394a1a0342c8db314cdd0896327d80f2e0b86e4cd35c326c9b9688218"
+    },
+    {
+      "name": "mirror-graphics-smoke.exe",
+      "sha256": "5ed59606d80ec85a65a7192e993a8419a1b3b8867c3fa5180523dc86b25df8aa"
+    }
+  ]
+}

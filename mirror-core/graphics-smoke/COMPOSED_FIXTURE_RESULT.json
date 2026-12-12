@@ -1,0 +1,26 @@
+{
+  "scope": "OFFLINE_COMPOSED_CODE_AND_WRITE_PLAN",
+  "subject": "mirror-graphics-smoke.exe",
+  "sha256": "5ed59606d80ec85a65a7192e993a8419a1b3b8867c3fa5180523dc86b25df8aa",
+  "local_identifiers": "ABSENT_ASCII_UTF16LE_UTF16BE",
+  "default": {"capture_target": "OWN_GENERATED_WINDOW", "hid_writes_enabled": false},
+  "opt_in": {
+    "argument": "--usb-generated-smoke",
+    "capture_target": "OWN_GENERATED_WINDOW",
+    "planned_colors_from_gpu_palette": 8,
+    "device_slots_per_frame": 144,
+    "mapping": "ONE_CAPTURED_COLOR_UNIFORM_TO_ALL_SLOTS",
+    "maximum_component": 64,
+    "minimum_frame_interval_ms": 125,
+    "planned_frames": 24,
+    "planned_feature_reports": 240,
+    "persistent_commands_in_plan": 0
+  },
+  "checks": [
+    {"command": "cargo fmt --all --check", "status": "PASS"},
+    {"command": "cargo test --offline --locked", "status": "PASS", "passed": 4},
+    {"command": "cargo clippy --offline --locked --all-targets -- -D warnings", "status": "PASS"},
+    {"command": "cargo build --offline --locked --release", "status": "PASS"}
+  ],
+  "hid_frames_submitted_during_this_fixture": 0
+}

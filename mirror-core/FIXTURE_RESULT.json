@@ -1,0 +1,57 @@
+{
+  "scope": "SYNTHETIC",
+  "source_cells": 120,
+  "output_leds": 104,
+  "input_hz": 60,
+  "minimum_palette_interval_ns": 83333334,
+  "deadband_levels_per_channel": 3,
+  "scenes": [
+    {
+      "scene": "STATIC",
+      "seconds": 5,
+      "input_frames": 300,
+      "palette_updates": 1
+    },
+    {
+      "scene": "MOVING",
+      "seconds": 5,
+      "input_frames": 300,
+      "palette_updates": 60
+    }
+  ],
+  "capture_failure": {
+    "retry_delays_ms": [
+      125,
+      250
+    ],
+    "attempts_ms": [
+      0,
+      125,
+      375
+    ],
+    "max_consecutive_failures": 3,
+    "paused": true,
+    "palette_updates": 0
+  },
+  "checks": [
+    {
+      "command": "cargo fmt --all --check",
+      "status": "PASS"
+    },
+    {
+      "command": "cargo test --offline --locked",
+      "status": "PASS",
+      "passed": 9
+    },
+    {
+      "command": "cargo clippy --offline --locked --all-targets -- -D warnings",
+      "status": "PASS"
+    },
+    {
+      "command": "cargo run --offline --locked --release",
+      "status": "PASS"
+    }
+  ],
+  "release_executable": "mirror-core.exe",
+  "sha256": "b6bb5a1394a1a0342c8db314cdd0896327d80f2e0b86e4cd35c326c9b9688218"
+}

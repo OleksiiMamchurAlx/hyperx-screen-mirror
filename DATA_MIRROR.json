@@ -1,0 +1,20 @@
+[
+  {
+    "label": "Выключено",
+    "duration_seconds": 12.79,
+    "helper_cpu_percent": 0.41,
+    "mean_cpu_package_watts": 135.3
+  },
+  {
+    "label": "Включено",
+    "duration_seconds": 12.799,
+    "helper_cpu_percent": 5.29,
+    "mean_cpu_package_watts": 155.5
+  },
+  {
+    "label": "Снова выключено",
+    "duration_seconds": 12.797,
+    "helper_cpu_percent": 0.18,
+    "mean_cpu_package_watts": 128.2
+  }
+]
