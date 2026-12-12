@@ -71,6 +71,7 @@
   },
   "regression": {
     "audio_endpoint_tests": 4,
+    "audio_endpoint_tests_scope": "EARLIER_HOST_THERMAL_REGRESSION_BEFORE_BASE_REPAIR_AND_DISPLAY_CYCLE",
     "home_assistant_http": 200,
     "windows_restarted_during_test": false,
     "physical_led_color_observed": false

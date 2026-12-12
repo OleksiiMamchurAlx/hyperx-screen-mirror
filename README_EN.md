@@ -1,10 +1,10 @@
 # Screen-to-keyboard RGB diagnostics and tools
 
-An independent Windows investigation of high CPU usage in NGENUITY Legacy Screen Mirror, with a tested repair procedure and Rust tools for the HyperX Alloy Origins keyboard. HyperX, HP, NVIDIA and Microsoft names identify compatibility and the test environment. The project has no vendor affiliation or endorsement.
+An independent Windows investigation of high CPU usage in NGENUITY Legacy Screen Mirror. The ZIP includes a manual repair procedure and four separate Rust tools for the tested HyperX Alloy Origins keyboard. HyperX, HP, NVIDIA and Microsoft names identify compatibility and the test environment. The project has no vendor affiliation or endorsement.
 
 ## Repair in NGENUITY
 
-Open **Keyboard → Lighting**, select **Base Settings**, hide the stale mirror layer and add a new **Screen Mirror** effect. Confirm that the active display is named in the new effect. On the tested system, rebuilding that binding to the MSI G241 restored dynamic lighting in Base Settings. A red and blue test card produced the matching keyboard preview colors. After restarting NGENUITY, the repaired base mode recorded 1.64% of total CPU and zero new managed exceptions over 20 seconds.
+Open **Keyboard → Lighting**, select **Base Settings**, hide the stale mirror layer and add a new **Screen Mirror** effect. Confirm that the active display is named in the new effect. Rebuilding that binding to the MSI G241 restored the red and blue response in the keyboard preview. After restarting NGENUITY, the repaired base mode recorded 1.64% of total CPU and zero new managed exceptions over 20 seconds. Physical keyboard color was outside this preview test.
 
 ## Evidence
 
@@ -19,4 +19,4 @@ The localized report contains [measurements](MEASUREMENTS_RU.md), the [capture a
 - **Graphics smoke** tests a generated, process-owned window through Windows Graphics Capture and D3D11. See [graphics-smoke/README_RU.md](mirror-core/graphics-smoke/README_RU.md) for the exact modes and test status.
 - **USB output** identifies the pinned `03F0:0591 REV_2122` lighting collection and provides a bounded volatile test. See [usb-output/README_RU.md](mirror-core/usb-output/README_RU.md).
 
-The release identifies the tested binaries by SHA‑256. Runtime evidence is specific to the recorded system and hardware revision. Check the test status before using an experimental mode. The source distribution includes third-party notices and the terms for the project's own code.
+The four Windows executables are unsigned. The release includes a SHA‑256 file for the ZIP and a manifest for the tested binaries. Runtime evidence is specific to the recorded system and hardware revision. Check the test status before using an experimental mode. The source distribution includes third-party notices and the terms for the project's own code.
