@@ -12,6 +12,8 @@ The same helper process used 0.41%, 5.29%, and 0.18% of total CPU in an off/on/o
 
 The localized report contains [measurements](MEASUREMENTS_RU.md), the [capture and USB path](PATH_RU.md), and the [test plan](TEST_PLAN_RU.md). The chart and its sanitized data are available as `mirror-comparison.png` and `DATA_MIRROR.json`.
 
+The [GPU test receipt](mirror-core/graphics-smoke/COMPOSED_DEFAULT_LIVE_RECEIPT.json) records six runs of the release executable without HID output. The [live test receipt](evidence/RELEASE_LIVE_BINDING.json) ties the separate GPU-to-USB run to the shipped SHA-256. The test checks its deadline before each report. A synchronous Windows HID call already in progress may return after that deadline.
+
 ## Tools
 
 - **Background control** inspects the exact NGENUITY Legacy 5.39.0.0 package in the current session. It can close a verified leftover helper after the main app has exited. See the [usage guide](README.md).

@@ -8,6 +8,8 @@
 
 Описание замеров находится в [MEASUREMENTS_RU.md](MEASUREMENTS_RU.md), цепочка захвата и USB-драйверов — в [PATH_RU.md](PATH_RU.md), маршруты приёмки — в [TEST_PLAN_RU.md](TEST_PLAN_RU.md), а материалы для ролика — в [YOUTUBE_RU.md](YOUTUBE_RU.md). [English overview](README_EN.md).
 
+Шесть запусков финальной графической сборки без обращения к HID записаны в [квитанции GPU-теста](mirror-core/graphics-smoke/COMPOSED_DEFAULT_LIVE_RECEIPT.json). [Квитанция сквозного прогона](evidence/RELEASE_LIVE_BINDING.json) связывает отдельный тест GPU и USB с SHA-256 выпущенных файлов. Утилита проверяет дедлайн перед каждой отправкой. Уже начатый синхронный вызов Windows HID может завершиться позже.
+
 Утилита пригодится, если после выхода из NGENUITY сохранился фоновый помощник. Распакуйте пакет в обычную папку и откройте PowerShell в этой папке. Сначала проверьте состояние.
 
 ```powershell
